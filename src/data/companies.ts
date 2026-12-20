@@ -18,7 +18,7 @@ export const companies: Company[] = [
     role: "Software Engineer",
     link: "https://www.linkedin.com/company/union54/posts/?feedView=all",
     period: "Sept 2025 - Present",
-    location: "Remote, USA",
+    location: "London, United Kingdom",
     description:
       "Feature owner of the regulatory reporting service, ensuring central bank compliance by engineering a data pipeline from DynamoDB to structured BI reports. Resurrected the core API for issuing MasterCard debit cards, while ensuring platform reliability through active on-call maintenance.",
   },
